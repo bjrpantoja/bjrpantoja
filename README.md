@@ -68,7 +68,7 @@ I'm a professional **Full-Stack Developer** with **7 years of experience** in we
 
 ## 💼 Current Experience
 
-> Designing and developing ICT-enabled systems while overseeing technical operations, security, and team development for DOST CALABARZON's MIS unit.
+> Designing and developing ICT-enabled systems while overseeing technical operations, security, and team development for the agency's MIS unit.
 
 - 🏗️ Plan, design, and develop **ICT-enabled systems** supporting operational, monitoring, and reporting requirements
 - 🔍 Lead **technical and code reviews** to ensure compliance with coding standards, security practices, and system architecture
